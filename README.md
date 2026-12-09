@@ -24,7 +24,7 @@ The end of the output, without colors and animation:
 ```text
   Python    3.13.18
   System    macOS (arm64)
-  Run at    2026-12-03 13:05
+  Run at    2026-12-09 13:36
 
  ██  █████   ██            ███████
 ███ ██   ██ ███   ██  ██        ██   ██████
@@ -39,6 +39,21 @@ The end of the output, without colors and animation:
  ██║██████╔╝██████╔╝   ██║
  ╚═╝╚═════╝ ╚═════╝    ╚═╝
 ```
+
+## Presentation
+
+The slides from the workshop, "GitHub som portfolio" (in Swedish). They cover why your GitHub matters, what to check before a repo goes public and how to get a free portfolio site with GitHub Pages.
+
+**[Browse the slides online](https://danielhallbro.github.io/CS26-Workshop/)** · [Download the PDF](slides/github-som-portfolio.pdf)
+
+<p>
+  <a href="https://danielhallbro.github.io/CS26-Workshop/#1"><img src="slides/thumb/01.png" width="24%" alt="Title slide"></a>
+  <a href="https://danielhallbro.github.io/CS26-Workshop/#5"><img src="slides/thumb/05.png" width="24%" alt="What can you put up?"></a>
+  <a href="https://danielhallbro.github.io/CS26-Workshop/#7"><img src="slides/thumb/07.png" width="24%" alt="Before you make a repo public"></a>
+  <a href="https://danielhallbro.github.io/CS26-Workshop/#9"><img src="slides/thumb/09.png" width="24%" alt="From repo to live site"></a>
+</p>
+
+The slide viewer is a single `index.html` in this repo, served by GitHub Pages. It is the same setup the slides walk through.
 
 ## Features
 
@@ -62,8 +77,13 @@ Requires Python 3.9 or newer. Run it in a terminal window at least 60 characters
 
 ```
 .
-├── main.py     # the animation
-└── README.md   # you are here
+├── main.py                          # the animation
+├── index.html                       # slide viewer, served by GitHub Pages
+├── slides/
+│   ├── github-som-portfolio.pdf     # the presentation
+│   ├── img/                         # slides as PNG, 1600 px
+│   └── thumb/                       # thumbnails, 480 px
+└── README.md                        # you are here
 ```
 
 ## What I learned
@@ -74,6 +94,7 @@ How to go from an empty folder to a public repo by writing code, committing it w
 
 - [x] Banner and system info
 - [x] Animated reveal
+- [x] Slides online with GitHub Pages
 - [ ] Add a GIF of the animation to this README
 
 ## Author
