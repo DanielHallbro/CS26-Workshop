@@ -66,8 +66,8 @@ The slide viewer is a single `index.html` in this repo, served by GitHub Pages. 
 ## Getting started
 
 ```bash
-git clone https://github.com/<username>/<repo>.git
-cd <repo>
+git clone https://github.com/DanielHallbro/CS26-Workshop.git
+cd CS26-Workshop
 python3 main.py
 ```
 
